@@ -1,0 +1,32 @@
+{
+  "generated": "2026-07-22",
+  "generated_by": "analytics-agent",
+  "week": "2026-W30",
+  "alerts": [
+    {
+      "level": "red",
+      "platform": "allthingsworn",
+      "type": "off_platform_share",
+      "value": 0.45,
+      "threshold": 0.35,
+      "message": "AllThingsWorn off-platform share is 45% of attributed revenue (red ≥ 35%). Check buyer provenance — platform ToS risk. Consider steering the next repeat order back through the platform."
+    },
+    {
+      "level": "amber",
+      "platform": "fansly",
+      "type": "funnel",
+      "message": "Fansly funnel: repeat buyers are 30% of subscribers vs 55% making a first PPV purchase — the drop-off after first purchase is the widest gap in the funnel. Retention filler (brew-and-banter reel) targets exactly this."
+    },
+    {
+      "level": "info",
+      "platform": "revealme",
+      "type": "review",
+      "message": "RevealMe has earned under £25/week for 6 straight weeks. Quarterly keep-or-drop review due September."
+    }
+  ],
+  "actions": [
+    "Steer VelvetCollector's next order back through AllThingsWorn (red off-platform share)",
+    "Ship the tattoo tour finale PPV on Thursday while the X campaign is warm",
+    "Repeat the Ellie-solo Reddit format Friday + first post in one new vetted sub"
+  ]
+}

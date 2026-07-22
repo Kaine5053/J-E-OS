@@ -1,0 +1,185 @@
+{
+  "week": "2026-W23",
+  "platforms": {
+    "fansly": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 393.11,
+      "net": 314.49,
+      "subs_total": 62,
+      "subs_new": 8,
+      "subs_lost": 2,
+      "follows_new": 192,
+      "ppv_sales": 14,
+      "customs": 1,
+      "messages_revenue": 45.08,
+      "funnel": {
+        "discovery": 1107,
+        "follows": 192,
+        "subscribes": 21,
+        "first_ppv": 12,
+        "repeat": 6
+      }
+    },
+    "clips4sale": {
+      "entry_type": "import",
+      "updated": "2026-06-08",
+      "gross": 192.16,
+      "net": 115.3,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 13,
+      "ppv_sales": 25,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 835,
+        "follows": 75,
+        "subscribes": 25,
+        "first_ppv": 25,
+        "repeat": 10
+      }
+    },
+    "chaturbate": {
+      "entry_type": "import",
+      "updated": "2026-06-08",
+      "gross": 267.95,
+      "net": 214.36,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 147,
+      "ppv_sales": 0,
+      "customs": 0,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 2672,
+        "follows": 147,
+        "subscribes": 38,
+        "first_ppv": 21,
+        "repeat": 9
+      }
+    },
+    "allthingsworn": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 173.13,
+      "net": 147.16,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 6,
+      "ppv_sales": 5,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 408,
+        "follows": 33,
+        "subscribes": 5,
+        "first_ppv": 5,
+        "repeat": 3
+      }
+    },
+    "feetfinder": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 25.3,
+      "net": 20.24,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 2,
+      "ppv_sales": 2,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 221,
+        "follows": 15,
+        "subscribes": 2,
+        "first_ppv": 2,
+        "repeat": 1
+      }
+    },
+    "fetishfinder": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 55.61,
+      "net": 44.49,
+      "subs_total": 20,
+      "subs_new": 1,
+      "subs_lost": 2,
+      "follows_new": 39,
+      "ppv_sales": 3,
+      "customs": 0,
+      "messages_revenue": 6.67,
+      "funnel": {
+        "discovery": 322,
+        "follows": 39,
+        "subscribes": 4,
+        "first_ppv": 2,
+        "repeat": 1
+      }
+    },
+    "revealme": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 22.93,
+      "net": 18.34,
+      "subs_total": 8,
+      "subs_new": 1,
+      "subs_lost": 1,
+      "follows_new": 9,
+      "ppv_sales": 1,
+      "customs": 0,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 93,
+        "follows": 9,
+        "subscribes": 1,
+        "first_ppv": 0,
+        "repeat": 0
+      }
+    },
+    "adultwork": {
+      "entry_type": "manual",
+      "updated": "2026-06-08",
+      "gross": 51.77,
+      "net": 34.17,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 6,
+      "ppv_sales": 3,
+      "customs": 1,
+      "messages_revenue": 4.55,
+      "funnel": {
+        "discovery": 502,
+        "follows": 20,
+        "subscribes": 2,
+        "first_ppv": 1,
+        "repeat": 1
+      }
+    }
+  },
+  "off_platform": [
+    {
+      "date": "2026-06-05",
+      "amount_gbp": 39.21,
+      "method": "revolut",
+      "item": "worn",
+      "buyer_alias": "VelvetCollector",
+      "source_platform": "allthingsworn",
+      "notes": "repeat bundle order"
+    },
+    {
+      "date": "2026-06-03",
+      "amount_gbp": 31.38,
+      "method": "revolut",
+      "item": "custom",
+      "buyer_alias": "NorthernGent42",
+      "source_platform": "fansly",
+      "notes": "custom paid direct at buyer request"
+    }
+  ]
+}

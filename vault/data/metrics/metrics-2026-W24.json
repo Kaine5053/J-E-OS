@@ -1,0 +1,176 @@
+{
+  "week": "2026-W24",
+  "platforms": {
+    "fansly": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 436.98,
+      "net": 349.58,
+      "subs_total": 66,
+      "subs_new": 6,
+      "subs_lost": 1,
+      "follows_new": 163,
+      "ppv_sales": 19,
+      "customs": 2,
+      "messages_revenue": 71.69,
+      "funnel": {
+        "discovery": 1113,
+        "follows": 163,
+        "subscribes": 23,
+        "first_ppv": 13,
+        "repeat": 7
+      }
+    },
+    "clips4sale": {
+      "entry_type": "import",
+      "updated": "2026-06-15",
+      "gross": 264.75,
+      "net": 158.85,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 6,
+      "ppv_sales": 26,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 807,
+        "follows": 73,
+        "subscribes": 26,
+        "first_ppv": 26,
+        "repeat": 10
+      }
+    },
+    "chaturbate": {
+      "entry_type": "import",
+      "updated": "2026-06-15",
+      "gross": 323.45,
+      "net": 258.76,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 147,
+      "ppv_sales": 0,
+      "customs": 0,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 2675,
+        "follows": 147,
+        "subscribes": 43,
+        "first_ppv": 23,
+        "repeat": 12
+      }
+    },
+    "allthingsworn": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 78.9,
+      "net": 67.07,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 7,
+      "ppv_sales": 3,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 400,
+        "follows": 32,
+        "subscribes": 3,
+        "first_ppv": 3,
+        "repeat": 2
+      }
+    },
+    "feetfinder": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 29.84,
+      "net": 23.87,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 5,
+      "ppv_sales": 2,
+      "customs": 1,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 183,
+        "follows": 13,
+        "subscribes": 2,
+        "first_ppv": 2,
+        "repeat": 1
+      }
+    },
+    "fetishfinder": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 66.15,
+      "net": 52.92,
+      "subs_total": 22,
+      "subs_new": 1,
+      "subs_lost": 0,
+      "follows_new": 42,
+      "ppv_sales": 2,
+      "customs": 0,
+      "messages_revenue": 10.73,
+      "funnel": {
+        "discovery": 346,
+        "follows": 42,
+        "subscribes": 5,
+        "first_ppv": 2,
+        "repeat": 1
+      }
+    },
+    "revealme": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 16.05,
+      "net": 12.84,
+      "subs_total": 8,
+      "subs_new": 1,
+      "subs_lost": 1,
+      "follows_new": 9,
+      "ppv_sales": 1,
+      "customs": 0,
+      "messages_revenue": 0,
+      "funnel": {
+        "discovery": 88,
+        "follows": 9,
+        "subscribes": 1,
+        "first_ppv": 0,
+        "repeat": 0
+      }
+    },
+    "adultwork": {
+      "entry_type": "manual",
+      "updated": "2026-06-15",
+      "gross": 46.21,
+      "net": 30.5,
+      "subs_total": 0,
+      "subs_new": 0,
+      "subs_lost": 0,
+      "follows_new": 4,
+      "ppv_sales": 2,
+      "customs": 0,
+      "messages_revenue": 6.65,
+      "funnel": {
+        "discovery": 452,
+        "follows": 18,
+        "subscribes": 2,
+        "first_ppv": 2,
+        "repeat": 1
+      }
+    }
+  },
+  "off_platform": [
+    {
+      "date": "2026-06-12",
+      "amount_gbp": 55.02,
+      "method": "revolut",
+      "item": "worn",
+      "buyer_alias": "VelvetCollector",
+      "source_platform": "allthingsworn",
+      "notes": "repeat bundle order"
+    }
+  ]
+}

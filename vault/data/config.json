@@ -1,0 +1,48 @@
+{
+  "off_platform_amber": 0.20,
+  "off_platform_red": 0.35,
+  "platforms": [
+    "fansly",
+    "clips4sale",
+    "chaturbate",
+    "allthingsworn",
+    "feetfinder",
+    "fetishfinder",
+    "revealme",
+    "adultwork"
+  ],
+  "platform_labels": {
+    "fansly": "Fansly",
+    "clips4sale": "Clips4Sale",
+    "chaturbate": "Chaturbate",
+    "allthingsworn": "AllThingsWorn",
+    "feetfinder": "FeetFinder",
+    "fetishfinder": "FetishFinder",
+    "revealme": "RevealMe",
+    "adultwork": "AdultWork"
+  },
+  "chaturbate_token_gbp": 0.04,
+  "tax_year": {
+    "label": "2026-27",
+    "start": "2026-04-06",
+    "end": "2027-04-05",
+    "trading_allowance_gbp": 1000,
+    "vat_threshold_gbp": 90000
+  },
+  "field_limits": {
+    "note": "adjust as platforms document limits — these are conservative working guesses",
+    "clips4sale_description_words": 5000,
+    "subscription_display_name": 60,
+    "subscription_tagline": 140,
+    "subscription_bio": 1500,
+    "subscription_tag": 30,
+    "subscription_tier_name": 40,
+    "clipstore_studio_name": 60,
+    "clipstore_clip_title": 80,
+    "marketplace_banner": 120,
+    "marketplace_bio": 1000,
+    "marketplace_listing_title": 100,
+    "cam_room_title": 200,
+    "cam_bio_html": 4000
+  }
+}
