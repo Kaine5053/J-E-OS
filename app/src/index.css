@@ -1,0 +1,57 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/fraunces/400.css';
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  /* chart marks — validated pair for dark surface #161019 */
+  --chart-crimson: #c24358;
+  --chart-amber: #c28432;
+}
+
+body {
+  @apply bg-ink text-cream font-sans antialiased;
+  background-image:
+    radial-gradient(1100px 500px at 85% -10%, rgba(142, 42, 60, 0.14), transparent 60%),
+    radial-gradient(900px 420px at -10% 100%, rgba(200, 144, 126, 0.07), transparent 55%);
+  background-attachment: fixed;
+}
+
+.glass {
+  background: rgba(22, 16, 25, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  @apply border border-line rounded-card shadow-card;
+}
+
+.h-display {
+  @apply font-display text-cream;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a1e2e;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* recharts text */
+.recharts-text {
+  fill: #9a8aa0;
+  font-size: 11px;
+}
+.recharts-cartesian-grid line {
+  stroke: rgba(42, 30, 46, 0.6);
+}
