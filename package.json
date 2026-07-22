@@ -1,0 +1,11 @@
+{
+  "name": "je-os",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "seed": "node scripts/seed-demo-data.js",
+    "postinstall": "npm --prefix app install"
+  }
+}
